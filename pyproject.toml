@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "moviejavan"
+version = "1.0.0"
+description = "Native Linux shell for the MovieJavan web application"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "MovieJavan Linux contributors" }]
+keywords = ["moviejavan", "linux", "webkitgtk", "vlc", "streaming", "gtk"]
+classifiers = [
+  "Environment :: X11 Applications :: GTK",
+  "Operating System :: POSIX :: Linux",
+  "Programming Language :: Python :: 3",
+  "Topic :: Multimedia :: Video",
+]
+
+[project.scripts]
+moviejavan = "moviejavan.__main__:run"
+
+[project.urls]
+Homepage = "https://github.com/pourmirzai/moviejavan-linux"
+Repository = "https://github.com/pourmirzai/moviejavan-linux"
+Issues = "https://github.com/pourmirzai/moviejavan-linux/issues"
+"Official service" = "https://moviejavan.com/"
+
+[tool.setuptools]
+packages = ["moviejavan"]

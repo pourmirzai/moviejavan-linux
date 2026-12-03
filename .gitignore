@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Build output
+dist/
+*.deb
+*.part
+
+# Local research notes and agent workspace (not part of the published project)
+docs/
+.zcode/
+.tools/
+.wine-investigation/
